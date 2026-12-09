@@ -1,0 +1,28 @@
+name: Vérification de la compilation iOS
+
+on:
+  push:
+    branches: [main]
+    paths: ["ios/**", ".github/workflows/ios-check.yml"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Générer le projet Xcode
+        working-directory: ios
+        run: |
+          brew install xcodegen
+          xcodegen
+      - name: Compiler (simulateur, sans signature)
+        working-directory: ios
+        run: |
+          xcodebuild build \
+            -project ProgrammeTV.xcodeproj \
+            -scheme ProgrammeTV \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            | tail -n 60
+          exit ${PIPESTATUS[0]}

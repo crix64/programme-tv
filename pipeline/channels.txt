@@ -1,0 +1,147 @@
+# Bouquet Canal+ : une chaîne par ligne, dans l'ordre d'affichage.
+# Format : Nom affiché | autre nom possible | autre nom possible ...
+# La correspondance avec la source XMLTV se fait sur le nom (sans accents, espaces ni ponctuation).
+# Les chaînes absentes de la source sont ignorées (voir docs/rapport.txt après chaque mise à jour).
+
+# --- TNT ---
+TF1
+France 2
+France 3
+Canal+ | Canal Plus | CANAL+
+France 5
+M6
+Arte
+LCP | LCP Assemblée nationale | LCP-AN | LCP Public Sénat
+France 4
+W9
+TMC
+TFX
+Gulli
+BFM TV | BFMTV
+CNews
+CStar
+LCI
+franceinfo | France Info | franceinfo:
+6ter
+RMC Story
+RMC Découverte
+Chérie 25
+L'Équipe | L'Equipe | La chaîne L'Équipe
+T18
+Novo19 | Novo 19
+TF1 Séries Films | TF1 Series Films
+
+# --- Chaînes Canal+ ---
+Canal+ Cinéma(s) | Canal+ Cinéma | Canal+ Cinemas | Canal Plus Cinéma
+Canal+ Grand Écran | Canal+ Grand Ecran
+Canal+ Sport | Canal Plus Sport
+Canal+ Sport 360 | Canal+ Sport360
+Canal+ Foot | Canal+ Premier League
+Canal+ Box Office | Canal+ Séries | Canal+ Series
+Canal+ Docs | Canal+ Docs
+Canal+ Kids | Canal+ Family
+Canal+ Décalé | Canal+ Decale
+Canal+ Live 1
+Canal+ Live 2
+
+# --- Cinéma ---
+Ciné+ OCS Frisson | Ciné+ Frisson | Cine+ Frisson
+Ciné+ OCS Émotion | Ciné+ Émotion | Cine+ Emotion
+Ciné+ OCS Famiz | Ciné+ Famiz | Cine+ Famiz
+Ciné+ OCS Classic | Ciné+ Classic | Cine+ Classic
+Ciné+ OCS Festival | Ciné+ Festival | Cine+ Festival
+Ciné+ OCS Premier | Ciné+ Premier | Cine+ Premier
+OCS | OCS Max
+TCM Cinéma | TCM Cinema
+Paramount Channel
+Action
+Polar+ | Polar Plus
+
+# --- Séries & divertissement ---
+Paris Première
+Téva | Teva
+RTL9 | RTL 9
+TV Breizh
+Comédie+ | Comedie+ | Comédie Plus
+Série Club | Serie Club
+Warner TV
+13ème Rue | 13e Rue | 13eme Rue
+Syfy
+Paramount Network
+AB1
+Novelas TV
+E!
+J-One
+Game One
+MCM
+NRJ 12 | NRJ12
+C8
+Mangas
+Molotov Channel
+
+# --- Découverte ---
+National Geographic | National Geographic Channel
+Nat Geo Wild | National Geographic Wild
+Planète+ | Planete+
+Planète+ Aventure | Planete+ Aventure | Planète+ A&E
+Planète+ Crime | Planete+ Crime | Planète+ CI
+Discovery Channel | Discovery
+Discovery Investigation | Investigation Discovery
+Histoire TV
+Toute l'Histoire | Toute l Histoire
+Ushuaïa TV | Ushuaia TV
+Science & Vie TV | Science et Vie TV
+Animaux
+Seasons
+Trek
+Museum TV
+Crime District
+Chasse et Pêche | Chasse & Pêche
+
+# --- Sport ---
+Eurosport 1
+Eurosport 2
+beIN Sports 1 | beIN SPORTS 1
+beIN Sports 2 | beIN SPORTS 2
+beIN Sports 3 | beIN SPORTS 3
+Infosport+ | Infosport Plus
+Equidia
+Automoto | Automoto La Chaîne
+Golf+ | Golf Plus
+Ligue 1+ | Ligue 1 Plus
+RMC Sport 1
+Sport en France
+
+# --- Jeunesse ---
+Disney Channel
+Disney Junior
+Canal J
+Tiji
+Piwi+ | Piwi Plus
+Boomerang
+Cartoon Network
+Cartoonito
+Nickelodeon
+Nickelodeon Junior | Nick Jr
+Nickelodeon Teen
+Boing
+Télétoon+ | Teletoon+
+Gulli Bil Arabi
+
+# --- Musique ---
+MTV
+M6 Music
+Mezzo
+Mezzo Live
+Trace Urban
+Melody
+
+# --- Info ---
+BFM Business
+Euronews
+France 24
+i24News | i24 News
+TV5Monde | TV5 Monde
+CNN International | CNN
+BBC News
+LCI

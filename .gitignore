@@ -1,0 +1,9 @@
+ios/ProgrammeTV.xcodeproj/
+ios/ProgrammeTV/Info.plist
+ios/ProgrammeTVWidget/Info.plist
+build/
+site/
+docs/
+__pycache__/
+.DS_Store
+*.p8
