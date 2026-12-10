@@ -153,7 +153,7 @@ struct ProgramRow: View {
             }
             Spacer(minLength: 0)
 
-            if !showProgress, let url = slot.program.imageURL {
+            if let url = slot.program.imageURL {
                 AsyncImage(url: url) { image in
                     image.resizable().scaledToFill()
                 } placeholder: {
