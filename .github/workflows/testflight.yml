@@ -10,9 +10,17 @@ on:
 
 jobs:
   testflight:
-    runs-on: macos-latest
+    runs-on: macos-15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+
+      - name: Xcode 26
+        run: |
+          # Apple exige le SDK iOS 26 (Xcode 26) ou plus récent pour TestFlight
+          XC=$(ls -d /Applications/Xcode_2[6-9]*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$XC" ]; then sudo xcode-select -s "$XC"; fi
+          xcodebuild -version
 
       - name: Générer le projet Xcode
         working-directory: ios
