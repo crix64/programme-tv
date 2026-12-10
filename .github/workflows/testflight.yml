@@ -28,7 +28,9 @@ jobs:
           mkdir -p "$RUNNER_TEMP/keys"
           echo "$ASC_KEY_P8_BASE64" | base64 --decode > "$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8"
 
-      - name: Archiver
+      # Signature « ad hoc » locale : aucun certificat créé (le compte en a un nombre limité).
+      # Apple signe pour de vrai à l'envoi.
+      - name: Archiver (signature ad hoc, sans certificat)
         working-directory: ios
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
@@ -44,6 +46,11 @@ jobs:
             -authenticationKeyID "$ASC_KEY_ID" \
             -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
             CURRENT_PROJECT_VERSION=${{ github.run_number }} \
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY="-" \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            PROVISIONING_PROFILE="" \
             | tail -n 60
           exit ${PIPESTATUS[0]}
 
